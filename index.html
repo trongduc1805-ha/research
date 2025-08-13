@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Manager</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      @import url('https://rsms.me/inter/inter.css');
+      /* Styles for react-pdf text layer */
+      .react-pdf__Page__textContent {
+        border-radius: 4px;
+      }
+    </style>
+    <link rel="stylesheet" href="https://esm.sh/react-pdf@7.7.1/dist/Page/AnnotationLayer.css">
+    <link rel="stylesheet" href="https://esm.sh/react-pdf@7.7.1/dist/Page/TextLayer.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^18.2.0/",
+    "react/": "https://esm.sh/react@^18.2.0/",
+    "react": "https://esm.sh/react@^18.2.0",
+    "@google/genai": "https://esm.sh/@google/genai@0.14.0",
+    "idb-keyval": "https://esm.sh/idb-keyval@6.2.1",
+    "react-pdf": "https://esm.sh/react-pdf@7.7.1",
+    "pdfjs-dist": "https://esm.sh/pdfjs-dist@3.11.174",
+    "@vercel/blob/client": "https://esm.sh/@vercel/blob@0.23.4/client",
+    "@vercel/blob/": "https://esm.sh/@vercel/blob@^1.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-black text-gray-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
